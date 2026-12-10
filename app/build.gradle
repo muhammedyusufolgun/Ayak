@@ -1,11 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.olgun.ayak'; compileSdk 35
- defaultConfig { applicationId 'com.olgun.ayak'; minSdk 26; targetSdk 35; versionCode 2; versionName '1.1' } }
+ defaultConfig { applicationId 'com.olgun.ayak'; minSdk 26; targetSdk 35; versionCode 3; versionName '1.2' } }
 
 dependencies { implementation 'androidx.core:core:1.13.1' }
 
-def iconDir = file("$buildDir/generated/ayakIcon")
-def iconFile = new File(iconDir, 'drawable/xray.jpg')
-iconFile.parentFile.mkdirs()
-iconFile.bytes = '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX/wAALCABQADEBAREA/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oACAEBAAA/APOPD0O++8zH3RivTbMsqKOyjGP51etyMsSfxFWPMHmbYzlu9V5ZW8xVkQqPVeRUs7R+WCDk1lfbR/drh/C0GXj/ANpua9AWYRqnG4sxH0qVFMXIbOTS2rne20jLHrUxiOS2d23jHrVa8kxHz1/lWH9o9zWD4e/dPF/s/wCFdrbKHEHfkk/jUU00hlZMDaW5b8aswx7C+Dkr0NS6c6mI8k7iSSTVTV32RME7/wAq57cPWsvTWEZJAO3oM11+mSb7rbngFfyxUzKtyskW7bIWILDtTlOxJMNnMWf0qDTJiQ8Z7c4pL4l42GemcVzfmNVSwB2rx3Bz2H1rb0688qZipHBHP51fsZMySljyJCfrViE77TcOpgIqhZTeVewhvusdp/HirtzgFlPBBxWZ9gWueRzDpyyDq2Bj/PtV6yOYc59yauRXbQlQOQxLMa1LF/Msio6hGFZhctNGEGSOmK2dQQ/aPduce9Usy+h/KuMmuNqLGQQpbj0rWjmMFihfBVugIyc//qqxAv7lXUrlv9rGParFpdMoXaTxyQKjW5WO83AdO1bju7tHOckbetM84f3W/KvO4ZxdeUjHhetaF1cCWCEAgEZ4Bq5O/wBntIV6OR19PWrNvcRJbRnawJzkg8fjVSKUSXnXKk10sF1Gq48zouNpBGKh+2H+8v6153pyq0w3HpVlto1RMEYGBx3q5qF6pWMOwJ5HFTvcLDpIfuV/maq6ZcPNcKduBu710MkrInzEAAc1jf2r9K5uORo23Keau2P7658xyM+9Go4N4g44wOKvt5csUmZMomNqVY0SLKliPvdD6c1evmKW8gZ1PHBHeuc4r//Z'.decodeBase64()
-android.sourceSets.main.res.srcDir(iconDir)
