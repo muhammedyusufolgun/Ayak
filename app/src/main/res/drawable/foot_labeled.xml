@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/foot_photo"/>
+    <item android:drawable="@drawable/icon_label"/>
+</layer-list>
